@@ -15,13 +15,13 @@ export const generateSalePDF = (sale: any) => {
     // Header
     doc.setFontSize(24);
     doc.setFont('helvetica', 'bold');
-    doc.setTextColor(5, 150, 105); // Emerald 600
-    doc.text('EnGroncho', 15, 20);
+    doc.setTextColor(44, 85, 17); // #2C5511 (Verde Mascolo)
+    doc.text('Mascolo Químicos', 15, 20);
 
     doc.setFontSize(10);
     doc.setFont('helvetica', 'normal');
     doc.setTextColor(100);
-    doc.text('SISTEMAS DE GESTIÓN INDUSTRIAL', 15, 26);
+    doc.text('FACTURADOR FISCAL Y GESTIÓN DE CLIENTES', 15, 26);
 
     // Sale info
     doc.setFontSize(14);
@@ -125,13 +125,13 @@ export const generateQuotationPDF = (quotation: any) => {
     // Header
     doc.setFontSize(24);
     doc.setFont('helvetica', 'bold');
-    doc.setTextColor(5, 150, 105); // Emerald 600
-    doc.text('EnGroncho', 15, 20);
+    doc.setTextColor(44, 85, 17); // #2C5511 (Verde Mascolo)
+    doc.text('Mascolo Químicos', 15, 20);
 
     doc.setFontSize(10);
     doc.setFont('helvetica', 'normal');
     doc.setTextColor(100);
-    doc.text('SISTEMAS DE GESTIÓN INDUSTRIAL', 15, 26);
+    doc.text('FACTURADOR FISCAL Y GESTIÓN DE CLIENTES', 15, 26);
 
     // Quotation info
     doc.setFontSize(14);
@@ -238,7 +238,7 @@ export const generateAccountStatementPDF = (client: any, transactions: any[]) =>
   
   doc.setFontSize(10);
   doc.setFont('helvetica', 'normal');
-  doc.text('NexusARCA - Gestión Industrial', 15, 32);
+  doc.text('Mascolo Químicos - Facturador Fiscal', 15, 32);
 
   // Client Info
   doc.setTextColor(51, 61, 41);

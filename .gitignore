@@ -4,3 +4,8 @@ dist/
 *.log
 *.db
 .DS_Store
+
+frontend/dist-electron/
+frontend/dist/
+*.exe
+*.7z
